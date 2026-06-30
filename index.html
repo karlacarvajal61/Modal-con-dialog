@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo de Modal</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+    <button onclick="window.mimodal.showModal()">Abrir Modal</button>
+
+    <dialog id="mimodal">
+        <h3>¡Hola! Soy una ventana modal</h3>
+        <p>Este modal se ha creado utilizando únicamente HTML nativo.</p>
+        <button onclick="window.mimodal.close()">Cerrar</button>
+    </dialog>
+</body>
+</html>
+
